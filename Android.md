@@ -1,3 +1,10 @@
+# Tips und Tricks
+* https://github.com/codepath/android_guides/wiki/Must-Have-Libraries
+* https://github.com/nisrulz/android-tips-tricks
+
+# Library lists
+* https://android.libhunt.com/
+
 # RecyclerView
 * [UltimateRecyclerView](https://github.com/cymcsg/UltimateRecyclerView)
 * [SectionedRecyclerViewAdapter](https://github.com/luizgrp/SectionedRecyclerViewAdapter)
@@ -10,11 +17,7 @@
 # Helper
 * https://github.com/pawegio/KAndroid
 
-# Pages
-* https://android.libhunt.com/
+
 
 # Newsletter 
 * https://android.libhunt.com/newsletter/archive
-
-# Tips und Tricks
-* https://github.com/nisrulz/android-tips-tricks
