@@ -13,6 +13,7 @@
 
 # Libraries
 * [Butterknife](http://jakewharton.github.io/butterknife/)
+* [Gandalf Splash](https://github.com/btkelly/gandalf)
 
 # Helper
 * https://github.com/pawegio/KAndroid
