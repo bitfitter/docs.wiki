@@ -1,10 +1,11 @@
 # RecyclerView
 * [UltimateRecyclerView](https://github.com/cymcsg/UltimateRecyclerView)
-* https://github.com/luizgrp/SectionedRecyclerViewAdapter
+* [SectionedRecyclerViewAdapter](https://github.com/luizgrp/SectionedRecyclerViewAdapter)
+* [RecyclerViewHelper](https://github.com/nisrulz/recyclerviewhelper)
 
 
 # Libraries
-* http://jakewharton.github.io/butterknife/
+* [Butterknife](http://jakewharton.github.io/butterknife/)
 
 # Helper
 * https://github.com/pawegio/KAndroid
